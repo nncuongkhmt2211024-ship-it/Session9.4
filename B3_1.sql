@@ -1,9 +1,9 @@
 CREATE TABLE Sales (
-                       sale_id SERIAL PRIMARY KEY,
-                       customer_id INT NOT NULL,
-                       product_id INT NOT NULL,
-                       sale_date DATE NOT NULL,
-                       amount NUMERIC(10, 2) NOT NULL
+   sale_id SERIAL PRIMARY KEY,
+   customer_id INT NOT NULL,
+   product_id INT NOT NULL,
+   sale_date DATE NOT NULL,
+   amount NUMERIC(10, 2) NOT NULL
 );
 
 -- Chèn 1.000 giao dịch ngẫu nhiên cho 50 khách hàng
